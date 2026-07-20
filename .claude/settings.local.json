@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x *)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(./scripts/setup.sh)",
+      "Bash(timeout 10 npm start)",
+      "Bash(awk *)",
+      "Bash(timeout 10 npx tsx src/index.ts)",
+      "Bash(timeout 15 npx tsx src/index.ts)",
+      "Bash(npm list *)",
+      "Bash(node -e \"const rrule = require\\('rrule'\\); console.log\\(Object.keys\\(rrule\\)\\);\")",
+      "Bash(node -e \"const { RRule } = require\\('rrule'\\); console.log\\(RRule\\); console.log\\('parse' in RParse ? 'has parse' : 'no parse'\\);\")",
+      "Bash(npm create *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npx vitest *)",
+      "Bash(docker compose down *)",
+      "Bash(where docker *)",
+      "Bash(where choco *)",
+      "Bash(/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe *)",
+      "Bash(docker version *)",
+      "Bash(./docker version *)",
+      "Bash(/c/Program Files/Docker/Docker/resources/bin/docker-compose.exe version *)",
+      "Bash(\"/c/Program Files/Docker/Docker/resources/bin/docker-compose.exe\" up -d)",
+      "Bash(/c/Program Files/Docker/Docker/resources/bin/docker.exe info *)",
+      "Bash(/c/Program Files/Docker/Docker/Docker Desktop.exe *)",
+      "Bash(curl -s http://localhost:3000/api/v1/admin/ai-provider)",
+      "Bash(npx tsx *)"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+# Local home server — serves on HTTP for LAN
+# Switch to your domain + HTTPS when you add one later
+
+:80 {
+    header {
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "DENY"
+        X-XSS-Protection "1; mode=block"
+        -Server
+    }
+
+    handle /api/* {
+        reverse_proxy backend:3000
+    }
+
+    handle /realtime {
+        reverse_proxy backend:3000 {
+            transport http {
+                versions h1
+            }
+        }
+    }
+
+    handle /push/* {
+        reverse_proxy backend:3000
+    }
+
+    handle {
+        reverse_proxy frontend:80
+    }
+
+    log {
+        output stdout
+        format console
+    }
+}
